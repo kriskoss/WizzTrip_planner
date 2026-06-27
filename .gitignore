@@ -1,0 +1,16 @@
+output/
+probe_output/
+.wizztrip_session.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+*.png
+*.html
+probe_*.py
+probe_search_*.json
+page_snippet.html
+sample_*.json
+natural_search.json

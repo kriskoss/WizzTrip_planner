@@ -1,0 +1,14 @@
+origin: WAW
+
+outbound_date: "2026-07-05"
+earliest_departure:   # HH:MM or leave empty for any time
+
+return_date: "2026-07-12"
+latest_return:        # HH:MM or leave empty for any time
+
+destinations: []
+
+delay_seconds: 2
+waw_arrivals: true       # Warsaw Chopin Airport website for return landings
+browser_times: true      # Wizz website search for bookable dep/arr times (recommended)
+headless: true

@@ -1,0 +1,14 @@
+origin: WAW
+
+outbound_date: "2026-07-05"
+earliest_departure:
+
+return_date: "2026-07-12"
+latest_return:
+
+destinations: []
+
+delay_seconds: 5
+waw_arrivals: true
+browser_times: true
+headless: true
